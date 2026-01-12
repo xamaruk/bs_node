@@ -1,0 +1,84 @@
+/* =========================================================
+   BOOTSTRAP 5.3.x — TEMA PERSONALIZADO SIN SCSS
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* =========================================================
+   COLORES BASE (texto, bg, alerts, utilities)
+   ========================================================= */
+
+:root, html[data-bs-theme="light"] {
+  --bs-primary: #ff0066;
+  --bs-primary-rgb: 255, 0, 102;
+
+  --bs-success: #cfdf1b;
+  --bs-success-rgb: 207, 223, 27;
+
+  --bs-danger: #353bdc;
+  --bs-danger-rgb: 53, 59, 220;
+
+  --bs-info: #f696fb;
+  --bs-info-rgb: 246, 150, 251;
+
+  --bs-warning: #ffc107;
+  --bs-warning-rgb: 255, 193, 7;
+}
+
+
+/* =========================================================
+  BOTONES — MISMA ESPECIFICIDAD QUE BOOTSTRAP
+   ========================================================= */
+
+/* PRIMARY */
+:root, html[data-bs-theme="light"] .btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #e6005c;
+  --bs-btn-hover-border-color: #e6005c;
+}
+
+/* SUCCESS */
+:root, html[data-bs-theme="light"] .btn-success {
+  --bs-btn-bg: var(--bs-success);
+  --bs-btn-border-color: var(--bs-success);
+}
+
+/* DANGER */
+:root, html[data-bs-theme="light"] .btn-danger {
+  --bs-btn-bg: var(--bs-danger);
+  --bs-btn-border-color: var(--bs-danger);
+}
+
+/* INFO */
+:root, html[data-bs-theme="light"] .btn-info {
+  --bs-btn-bg: var(--bs-info);
+  --bs-btn-border-color: var(--bs-info);
+}
+
+/* WARNING */
+:root, html[data-bs-theme="light"] .btn-warning {
+  --bs-btn-bg: var(--bs-warning);
+  --bs-btn-border-color: var(--bs-warning);
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+:root, html[data-bs-theme="light"] {
+  --bs-link-color: var(--bs-primary);
+  --bs-link-hover-color: #e6005c;
+}
+
+
+/* =========================================================
+   TIPOGRAFÍA
+   ========================================================= */
+
+:root, html[data-bs-theme="light"] {
+  --bs-font-sans-serif: "Montserrat", sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+}
